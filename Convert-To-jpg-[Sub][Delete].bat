@@ -1,6 +1,11 @@
 @echo off
-for /r %%a in (*.jpeg *.png *.webp *.jfif) do (
-    magick "%%a" "%%~dpna.jpg"
+setlocal enabledelayedexpansion
+set count=0
+
+for /r %%a in (*.heic *.jpeg *.webp *.png *.jfif *.avif *.tif *.tiff) do (
+    set /a count+=1
+    echo !count!. %%a
+    magick "%%a" "%%~na.jpg"
     del "%%a"
 )
 echo Conversion complete! All files have been converted to .jpg and deleted.
