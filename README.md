@@ -1,20 +1,15 @@
-• Convert-To-jpg
+• [Convert To JPG]
+- Batch Converts All Images in "Current Folder" 
+From: (.heic .jpeg .webp .png .jfif .avif .tif .tiff) 
+To: (.jpg)
+Then Deletes All Converted Files (Except JPG)
 
-Batch Converts all files in "Current Folder" 
-From jpeg-png-jfif-webp To jpg
-
-• Convert-To-jpg-[Delete]
-
-Batch Converts all files in "Current Folder" 
-From jpeg-png-jfif-webp To jpg
-Then Deletes converted files (except jpg)
-
-• Convert-To-jpg-[Sub][Delete]
-
-Batch Converts all files in "Current Folder" + "All Sub Folders"
-From jpeg-png-jfif-webp To jpg
-Then Deletes converted files (except jpg)
+• [Convert To JPG (Subfolders)]
+- Batch Converts All Images in "Subfolders in Current Folder"
+From: (.heic .jpeg .webp .png .jfif .avif .tif .tiff) 
+To: (.jpg)
+Then Deletes All Converted Files (Except JPG)
 
 
-Might Require ImageMagick Installed 
-https://imagemagick.org/script/download.php#windows
+** Requires ImageMagick Installed **
+DL→ https://imagemagick.org/script/download.php#windows
