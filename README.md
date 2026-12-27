@@ -1,14 +1,14 @@
-• [Convert To JPG]
+- [Convert To JPG]
 
-- Batch Converts All Images in "Current Folder" 
+Batch Converts All Images in "Current Folder" 
 From: (.heic .jpeg .webp .png .jfif .avif .tif .tiff) 
 To: (.jpg)
 Then Deletes All Converted Files (Except JPG)
 
 
-• [Convert To JPG (Subfolders)]
+- [Convert To JPG (Subfolders)]
 
-- Batch Converts All Images in "Subfolders in Current Folder"
+Batch Converts All Images in "Subfolders in Current Folder"
 From: (.heic .jpeg .webp .png .jfif .avif .tif .tiff) 
 To: (.jpg)
 Then Deletes All Converted Files (Except JPG)
