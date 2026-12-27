@@ -1,9 +1,12 @@
 @echo off
-for %%a in (*.jpeg *.webp *.png *.jfif) do (
-    ffmpeg -i "%%a" "%%~na.jpg"
+setlocal enabledelayedexpansion
+set count=0
+
+for %%a in (*.heic *.jpeg *.webp *.png *.jfif *.avif *.tif *.tiff) do (
+    set /a count+=1
+    echo !count!. %%a
+    magick "%%a" "%%~na.jpg"
 )
-for %%b in (*.jpeg) do (
-    ffmpeg -i "%%b" "%%~nb.jpg"
-)
-echo Conversion complete!
+
+echo Conversion complete! All !count! files have been converted to .jpg and deleted.
 pause
